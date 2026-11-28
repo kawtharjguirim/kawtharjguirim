@@ -1,6 +1,6 @@
 {
   "username": "kawtharjguirim",
-  "fetched_at": "2026-11-27T16:43:59.717297+00:00",
+  "fetched_at": "2026-11-28T15:36:38.585744+00:00",
   "days": [
     {
       "date": "2025-11-23",
@@ -1851,12 +1851,17 @@
       "date": "2026-11-21",
       "level": 1,
       "count": null
+    },
+    {
+      "date": "2026-11-28",
+      "level": 4,
+      "count": null
     }
   ],
   "stats": {
-    "total_last_year": 254,
-    "current_streak": 117,
-    "longest_streak": 117,
+    "total_last_year": 261,
+    "current_streak": 118,
+    "longest_streak": 118,
     "best_day": {
       "date": "2025-11-23",
       "level": 0,

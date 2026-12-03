@@ -1,6 +1,6 @@
 {
   "username": "kawtharjguirim",
-  "fetched_at": "2026-12-02T02:45:18.159513+00:00",
+  "fetched_at": "2026-12-03T07:33:52.493471+00:00",
   "days": [
     {
       "date": "2025-11-30",
@@ -154,22 +154,22 @@
     },
     {
       "date": "2026-06-28",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-07-05",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-07-12",
-      "level": 3,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-07-19",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -224,7 +224,7 @@
     },
     {
       "date": "2026-10-04",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -264,7 +264,7 @@
     },
     {
       "date": "2026-11-29",
-      "level": 4,
+      "level": 2,
       "count": null
     },
     {
@@ -419,7 +419,7 @@
     },
     {
       "date": "2026-06-29",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -444,7 +444,7 @@
     },
     {
       "date": "2026-08-03",
-      "level": 3,
+      "level": 1,
       "count": null
     },
     {
@@ -644,7 +644,7 @@
     },
     {
       "date": "2026-05-05",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-08-25",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-09-01",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -744,7 +744,7 @@
     },
     {
       "date": "2026-09-22",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -794,7 +794,7 @@
     },
     {
       "date": "2026-12-01",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -1054,12 +1054,12 @@
     },
     {
       "date": "2026-11-25",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-12-02",
-      "level": 0,
+      "level": 4,
       "count": null
     },
     {
@@ -1094,7 +1094,7 @@
     },
     {
       "date": "2026-01-15",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -1219,22 +1219,22 @@
     },
     {
       "date": "2026-07-09",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-07-16",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-07-23",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-07-30",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -1254,7 +1254,7 @@
     },
     {
       "date": "2026-08-27",
-      "level": 4,
+      "level": 2,
       "count": null
     },
     {
@@ -1299,7 +1299,7 @@
     },
     {
       "date": "2026-10-29",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -1314,11 +1314,16 @@
     },
     {
       "date": "2026-11-19",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-11-26",
+      "level": 1,
+      "count": null
+    },
+    {
+      "date": "2026-12-03",
       "level": 1,
       "count": null
     },
@@ -1479,7 +1484,7 @@
     },
     {
       "date": "2026-07-10",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -1494,7 +1499,7 @@
     },
     {
       "date": "2026-07-31",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -1504,12 +1509,12 @@
     },
     {
       "date": "2026-08-14",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
       "date": "2026-08-21",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -1579,7 +1584,7 @@
     },
     {
       "date": "2026-11-27",
-      "level": 4,
+      "level": 2,
       "count": null
     },
     {
@@ -1739,7 +1744,7 @@
     },
     {
       "date": "2026-07-11",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -1779,7 +1784,7 @@
     },
     {
       "date": "2026-09-05",
-      "level": 2,
+      "level": 1,
       "count": null
     },
     {
@@ -1844,9 +1849,9 @@
     }
   ],
   "stats": {
-    "total_last_year": 332,
-    "current_streak": 0,
-    "longest_streak": 121,
+    "total_last_year": 372,
+    "current_streak": 123,
+    "longest_streak": 123,
     "best_day": {
       "date": "2025-11-30",
       "level": 0,

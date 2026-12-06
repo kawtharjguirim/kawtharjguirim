@@ -1,12 +1,7 @@
 {
   "username": "kawtharjguirim",
-  "fetched_at": "2026-12-05T15:42:12.595903+00:00",
+  "fetched_at": "2026-12-06T15:43:49.584497+00:00",
   "days": [
-    {
-      "date": "2025-11-30",
-      "level": 0,
-      "count": null
-    },
     {
       "date": "2025-12-07",
       "level": 0,
@@ -268,8 +263,8 @@
       "count": null
     },
     {
-      "date": "2025-12-01",
-      "level": 0,
+      "date": "2026-12-06",
+      "level": 1,
       "count": null
     },
     {
@@ -533,11 +528,6 @@
       "count": null
     },
     {
-      "date": "2025-12-02",
-      "level": 0,
-      "count": null
-    },
-    {
       "date": "2025-12-09",
       "level": 0,
       "count": null
@@ -795,11 +785,6 @@
     {
       "date": "2026-12-01",
       "level": 1,
-      "count": null
-    },
-    {
-      "date": "2025-12-03",
-      "level": 0,
       "count": null
     },
     {
@@ -1063,11 +1048,6 @@
       "count": null
     },
     {
-      "date": "2025-12-04",
-      "level": 0,
-      "count": null
-    },
-    {
       "date": "2025-12-11",
       "level": 0,
       "count": null
@@ -1328,11 +1308,6 @@
       "count": null
     },
     {
-      "date": "2025-12-05",
-      "level": 0,
-      "count": null
-    },
-    {
       "date": "2025-12-12",
       "level": 0,
       "count": null
@@ -1590,11 +1565,6 @@
     {
       "date": "2026-12-04",
       "level": 1,
-      "count": null
-    },
-    {
-      "date": "2025-12-06",
-      "level": 0,
       "count": null
     },
     {
@@ -1859,16 +1829,15 @@
     }
   ],
   "stats": {
-    "total_last_year": 398,
-    "current_streak": 125,
-    "longest_streak": 125,
+    "total_last_year": 402,
+    "current_streak": 126,
+    "longest_streak": 126,
     "best_day": {
-      "date": "2025-11-30",
+      "date": "2025-12-07",
       "level": 0,
       "count": null
     },
     "monthly_totals": {
-      "2025-11": 0,
       "2025-12": 0,
       "2026-01": 0,
       "2026-02": 0,

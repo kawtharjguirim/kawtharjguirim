@@ -1,6 +1,6 @@
 {
   "username": "kawtharjguirim",
-  "fetched_at": "2026-12-21T15:34:10.263305+00:00",
+  "fetched_at": "2026-12-22T14:10:45.255003+00:00",
   "days": [
     {
       "date": "2025-12-21",
@@ -529,7 +529,7 @@
     },
     {
       "date": "2026-12-21",
-      "level": 0,
+      "level": 1,
       "count": null
     },
     {
@@ -790,6 +790,11 @@
     {
       "date": "2026-12-15",
       "level": 1,
+      "count": null
+    },
+    {
+      "date": "2026-12-22",
+      "level": 0,
       "count": null
     },
     {
@@ -1834,7 +1839,7 @@
     }
   ],
   "stats": {
-    "total_last_year": 463,
+    "total_last_year": 464,
     "current_streak": 0,
     "longest_streak": 133,
     "best_day": {
